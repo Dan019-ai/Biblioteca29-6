@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef3f7;
+}
+
+header {
+  background: linear-gradient(135deg, #2477b3, #37b37e);
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: #2477b3;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, select, button {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #2477b3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #15527d;
+}
+
+#mensaje {
+  text-align: center;
+  font-weight: bold;
+}
+
+.ok { color: green; }
+.error { color: red; }
+
+.acciones {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.sin-resultados {
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  color: #555;
+}
+
+.galeria {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.tarjeta {
+  width: 230px;
+  background: #f8fbff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border-top: 5px solid #2477b3;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.vacunada {
+  color: green;
+  font-weight: bold;
+}
+
+.no-vacunada {
+  color: red;
+  font-weight: bold;
+}
+
+.eliminar {
+  margin-top: 10px;
+  background-color: #b3261e;
+}
+
+@media (max-width: 768px) {
+  .acciones { flex-direction: column; }
+  .tarjeta { width: 90%; }
+}

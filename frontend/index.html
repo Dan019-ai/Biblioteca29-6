@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Libros</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Sistema de Libros</h1>
+
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Registrar libro</h2>
+    <form id="formLibro">
+      <input type="text" id="titulo" placeholder="Título del libro">
+      <input type="text" id="autor" placeholder="Autor del libro">
+      <input type="number" id="anio" placeholder="Año de publicación">
+      <button type="submit">Guardar libro</button>
+    </form>
+    <p id="mensaje"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Listado de libros</h2>
+
+    <div class="acciones">
+      <button id="btnCargar">Recargar libros</button>
+      <button id="btnTodos">Mostrar todos</button>
+    </div>
+
+    <div id="listadoLibros" class="galeria"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
+        <option value="Libro">Libro</option>
+       
+      </select>
+      <input type="number" id="anio" placeholder="Año de publicación">
+      <select id="disponible">
+        <option value="true">Disponible</option>
+        <option value="false">No disponible</option>
+      </select>
+      <button type="submit">Guardar libro</button>
+    </form>
+    <p id="mensaje"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Listado de libros</h2>
+
+    <div class="acciones">
+      <button id="btnCargar">Recargar libros</button>
+      <button id="btnTodos">Mostrar todos</button>
+      <button id="btnDisponibles">Mostrar disponibles</button>
+      <button id="btnNoDisponibles">Mostrar no disponibles</button>
+    </div>
+
+    <div id="listadoLibros" class="galeria"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
